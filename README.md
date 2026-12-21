@@ -24,4 +24,3 @@ npm install prismarine-nbt
 node index.js
 ```
 
-> **Note:** Best used for full blocks, as stairs, slabs, and entities are duplicated as-is or cleared.
